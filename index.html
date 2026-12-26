@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="robots" content="noindex, nofollow"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="theme-color" content="#0B1F1E"/>
+<title>{{PRODUCT}} · Your Alien, auto-generated in real time</title>
+<meta name="description" content="Type your Alien # and get a free {{PRODUCT}} of your Alien on Ape — limited time, one a day. Rendered in real time on your device. Not AI. No credits."/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="{{PRODUCT}}"/>
+<meta property="og:title" content="{{PRODUCT}}"/>
+<meta property="og:description" content="Your Alien, auto-generated in real time. Free for a limited time. Not AI. No credits."/>
+<meta property="og:image" content="https://gm.alienonape.com/assets/site/og_instant_render.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@alienonape"/>
+<meta name="twitter:title" content="{{PRODUCT}}"/>
+<meta name="twitter:description" content="Your Alien, auto-generated in real time. Free for a limited time. Not AI. No credits."/>
+<meta name="twitter:image" content="https://gm.alienonape.com/assets/site/og_instant_render.jpg"/>
+<link rel="icon" href="/assets/site/favicon_32.png" sizes="32x32"/>
+<link rel="icon" href="/assets/site/favicon.svg" type="image/svg+xml"/>
+<link rel="apple-touch-icon" href="/assets/site/favicon_180.png"/>
+<link rel="preload" href="/assets/fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="stylesheet" href="./css/gm_tool.css?v=ir20261123a"/>
+</head>
+<body>
+<div class="page-bg" id="pageBg" aria-hidden="true"><canvas id="pageBgC"></canvas></div>
+<div class="glow" aria-hidden="true"></div>
+<nav class="nav">
+  <a class="brand" href="/" aria-label="{{PRODUCT}} home"><img src="/assets/brand/gm/aoa_ufo_4_compact_straight_c_level_axis_reverse.svg" alt="Alien on Ape" width="995" height="391"/></a>
+  <div id="quota" class="quota" data-s="load"><i></i><span id="quotaTxt">Checking…</span></div>
+</nav>
+
+<main>
+  <section class="hero">
+    <div class="copy">
+      <p class="eyebrow">AoA Studio · New</p>
+      <h1>{{PRODUCT}}</h1>
+      <p class="pitch">Your Alien, auto-generated in real&nbsp;time.</p>
+      <p class="lede">Type your Alien # and get a free 10&#8209;second GM clip from Alien House. Free for a limited time — one {{PRODUCT}} a day.</p>
+      <form id="pick" class="pick" autocomplete="off" novalidate>
+        <label for="tok" class="sr">Your Alien number</label>
+        <div class="field">
+          <span class="hash" aria-hidden="true">#</span>
+          <input id="tok" inputmode="numeric" pattern="[0-9]*" placeholder="Alien #" maxlength="4" required aria-describedby="hint"/>
+          <button id="go" type="submit" class="cta">Render</button>
+        </div>
+        <div id="hint" class="hint">Any Alien from 1 to <span id="supply">3333</span></div>
+      </form>
+    </div>
+
+    <div class="stage" id="stage">
+      <ol id="steps" class="steps" aria-label="Progress">
+        <li data-k="load"><i>1</i><span>Loading your Alien</span></li>
+        <li data-k="render"><i>2</i><span>Rendering</span></li>
+        <li data-k="ready"><i>3</i><span>Ready</span></li>
+      </ol>
+      <div id="box" class="box">
+        <video id="ex" class="ex" src="/assets/site/example_258.mp4" poster="/assets/site/example_258_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Example {{PRODUCT}} of Alien #258"></video>
+        <span id="tag" class="tag">Example · Alien #258</span>
+        <iframe id="scene" title="{{PRODUCT}} stage" allow="autoplay" hidden></iframe>
+        <video id="vid" class="res" controls playsinline muted hidden></video>
+        <div id="veil" class="veil off"><img src="/assets/brand/gm/aoa_ufo_4_compact_straight_c_level_axis_reverse.svg" alt=""/><span id="veilTxt"></span><i class="bar"><b id="bar"></b></i></div>
+      </div>
+      <div class="meter" id="meter">
+        <div class="mrow"><span id="status" class="status" role="status" aria-live="polite">Your Alien renders right here, live.</span><span id="pct" class="pct"></span></div>
+        <i class="track"><b id="prog"></b></i>
+      </div>
+      <div class="ctrl" id="ctrl" hidden>
+        <button id="play" class="ghost" disabled>▶ Preview</button>
+        <div class="seg" role="radiogroup" aria-label="Video size">
+          <button type="button" role="radio" aria-checked="true" data-q="full">Full HD</button>
+          <button type="button" role="radio" aria-checked="false" data-q="fast">Fast</button>
+        </div>
+        <button id="rec" class="cta wide">Render</button>
+      </div>
+      <div id="out" class="out" hidden>
+        <a id="dl" class="cta wide" download>Save video</a>
+        <button id="share" type="button" class="xshare wide"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.74l7.727-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      </div>
+      <p class="tip"><span class="dot" aria-hidden="true"></span>Keep your screen on and this page open while it renders. Wi-Fi recommended.</p>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="howT">
+    <h2 id="howT" class="kicker">How it works</h2>
+    <ol class="cards">
+      <li><b>01</b><h3>Type your #</h3><p>Enter any Alien on Ape number from 1 to 3333.</p></li>
+      <li><b>02</b><h3>It renders live</h3><p>Your real 3D Alien is rendered in real time, right on your device.</p></li>
+      <li><b>03</b><h3>Save &amp; share</h3><p>Get a 10-second MP4. Save it or share it straight to X.</p></li>
+    </ol>
+  </section>
+
+  <section class="honest" aria-label="How it is made">
+    <p><strong>Not AI. No credits.</strong> Rendered in real time on your device.</p>
+  </section>
+
+  <section class="faq" aria-labelledby="faqT">
+    <h2 id="faqT" class="kicker">FAQ</h2>
+    <details><summary>Does it use my data?</summary><p>Yes. Your phone downloads the Alien House scene and your Alien’s 3D model, then renders and records the clip itself. No server makes the video, so use Wi-Fi if you can.</p></details>
+    <details><summary>How long does it take?</summary><p>Loading takes about 30–90 seconds, and rendering about a minute on most phones. Keep the screen on and this page open until it’s ready.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes — free for a limited time. One {{PRODUCT}} a day, reset at midnight Pacific. Preview is always free. Free access may end or change.</p></details>
+    <details><summary>Is this AI?</summary><p>No. It’s your Alien’s real 3D model in a real-time 3D scene made by AoA Studio. No AI, no credits, no prompts.</p></details>
+  </section>
+</main>
+
+<footer class="foot">
+  <img src="/assets/brand/gm/aoa_ufo_4_compact_straight_c_level_axis_reverse.svg" alt="" width="995" height="391"/>
+  <p>© 2026 AoA Studio. All rights reserved.</p>
+  <p><a href="/terms">Terms</a><span aria-hidden="true">·</span><a href="/licenses">Licenses</a></p>
+</footer>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js"}}</script>
+<script type="module" src="./js/gm_bg.js?v=ir20261123a"></script>
+<script type="module" src="./js/gm_tool.js?v=ir20261122c"></script>
+</body>
+</html>

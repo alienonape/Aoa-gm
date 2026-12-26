@@ -1,0 +1,18 @@
+# AoA Studio (static site)
+node_modules/
+.vercel/
+.cache/
+*.zip
+.DS_Store
+Thumbs.db
+*.log
+.env*
+.vercel
+__pycache__/
+
+# Mudwater packs emote GLB: local symlink to the deliverable (swap for v5.2), never committed
+assets/frens/mudwater/*.glb
+
+# build output (Vercel outputDirectory; not committed)
+dist/
+share_link*.txt

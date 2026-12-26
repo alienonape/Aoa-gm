@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "javascript-obfuscator": "^5.10.1"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  },
+  "scripts": {
+    "build": "node scripts/build_secure.mjs"
+  }
+}
